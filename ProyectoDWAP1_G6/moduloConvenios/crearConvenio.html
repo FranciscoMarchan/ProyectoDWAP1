@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Agregar Convenio</title>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+
+ <div class="logo-SSP">
+        <img src="../img/ImagenProyectoDWA.png" alt="Logo">
+        <h1>SSP</h1>
+    </div>
+
+        <nav>
+            <ul>
+                <li><a href="../inicio/index.html">Inicio</a></li>
+                <li><a href="../moduloEstudiante/estudiante.html">Estudiantes</a></li>
+                <li><a href="../moduloConvenios/convenios.html">Convenios</a></li>
+                <li><a href="../moduloEmpresa/empresa.html">Empresas</a></li>
+                <li><a href="../moduloHoras/registroHoras.html">Horas</a></li>
+                <li><a href="../moduloValidacionesReportes/validaciones.html">Validaciones</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO -->
+    <main>
+
+        <section class="formulario">
+
+            <h1>Registrar Convenio</h1>
+
+            <form id="formConvenios">
+
+                <!-- EMPRESA -->
+                <div>
+                    <label>Empresa</label>
+                    <input type="text" id="empresa" placeholder="Ingrese el nombre de la empresa">
+                </div>
+
+                <!-- REPRESENTANTE -->
+                <div>
+                    <label>Representante Legal</label>
+                    <input type="text" id="representante" placeholder="Ingrese el representante legal de la empresa">
+                </div>
+
+                <!-- ESTUDIANTE -->
+<div>
+    <label>Estudiante</label>
+
+    <input
+        type="text"
+        id="estudiante"
+        placeholder="Ingrese el nombre del estudiante"
+    >
+</div>
+
+                <!-- FECHA INICIO -->
+                <div>
+                    <label>Fecha de Inicio</label>
+                    <input type="date" id="fechaInicio">
+                </div>
+
+                <!-- FECHA FIN -->
+                <div>
+                    <label>Fecha de Fin</label>
+                    <input type="date" id="fechaFin">
+                </div>
+
+                <!-- ESTADO -->
+                <div>
+                    <label>Estado</label>
+                    <select id="estado">
+                        <option value="">Seleccione un estado</option>
+                        <option value="activo">Activo</option>
+                        <option value="pendiente">Pendiente</option>
+                        <option value="inactivo">Inactivo</option>
+                    </select>
+                </div>
+
+                <!-- DESCRIPCIÓN -->
+                <div>
+                    <label>Descripción</label>
+                    <input type="text" id="descripcion" placeholder="Ingrese una descripción">
+                </div>
+
+                <!-- BOTONES -->
+                <div class="botones">
+
+                    <a href="convenios.html">
+                        <button type="button">Guardar</button>
+                    </a>
+
+                    <a href="convenios.html">
+                        <button type="button">Cancelar</button>
+                    </a>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

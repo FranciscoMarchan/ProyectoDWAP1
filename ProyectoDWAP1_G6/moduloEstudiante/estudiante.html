@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Prácticas Preprofesionales</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+
+ <div class="logo-SSP">
+        <img src="../img/ImagenProyectoDWA.png" alt="Logo">
+        <h1>SSP</h1>
+    </div>
+
+        <nav>
+            <ul>
+                <li><a href="../inicio/index.html">Inicio</a></li>
+                <li><a href="../moduloEstudiante/estudiante.html">Estudiantes</a></li>
+                <li><a href="../moduloConvenios/convenios.html">Convenios</a></li>
+                <li><a href="../moduloEmpresa/empresa.html">Empresas</a></li>
+                <li><a href="../moduloHoras/registroHoras.html">Horas</a></li>
+                <li><a href="../moduloValidacionesReportes/validaciones.html">Validaciones</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="contenedor">
+
+            <h1>Gestión de Estudiantes</h1>
+
+            <!-- BOTÓN AGREGAR -->
+            <a href="crearEstudiante.html">
+                <button class="btn-agregar">
+                    + Agregar estudiante
+                </button>
+            </a>
+<!-- TABLA -->
+<table>
+
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Carrera</th>
+            <th>Correo</th>
+            <th>Empresa</th>
+            <th>Horas</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        <tr>
+            <td>Ashley Villacis</td>
+            <td>Sistemas Computacionales</td>
+            <td>Ashley03@gmail.com</td>
+            <td>Claro</td>
+            <td>120</td>
+
+            <td>
+
+                <a href="editarAshley.html">
+                    <button class="boton-editar">
+                        Editar
+                    </button>
+                </a>
+
+                <button class="boton-eliminar">
+                    Eliminar
+                </button>
+
+            </td>
+        </tr>
+
+        <tr>
+            <td>Wagner Ronquillo</td>
+            <td>Software</td>
+            <td>wagner@gmail.com</td>
+            <td>CNT</td>
+            <td>80</td>
+
+            <td>
+
+                <a href="editarWagner.html">
+                    <button class="boton-editar">
+                        Editar
+                    </button>
+                </a>
+
+                <button class="boton-eliminar">
+                    Eliminar
+                </button>
+
+            </td>
+        </tr>
+
+        <tr>
+            <td>Francisco Marchán</td>
+            <td>TIC</td>
+            <td>francisco@gmail.com</td>
+            <td>Banco Pichincha</td>
+            <td>150</td>
+
+            <td>
+
+                <a href="editarFrancisco.html">
+                    <button class="boton-editar">
+                        Editar
+                    </button>
+                </a>
+
+                <button class="boton-eliminar">
+                    Eliminar
+                </button>
+
+            </td>
+        </tr>
+
+    </tbody>
+
+</table>
+        </section>
+
+    </main>
+
+</body>
+</html>

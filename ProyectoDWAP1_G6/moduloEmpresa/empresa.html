@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Módulo Empresas</title>
+
+</head>
+
+
+<body>
+     <header>
+
+ <div class="logo-SSP">
+        <img src="../img/ImagenProyectoDWA.png" alt="Logo">
+        <h1>SSP</h1>
+    </div>
+
+        <nav>
+            <ul>
+                <li><a href="../inicio/index.html">Inicio</a></li>
+                <li><a href="../moduloEstudiante/estudiante.html">Estudiantes</a></li>
+                <li><a href="../moduloConvenios/convenios.html">Convenios</a></li>
+                <li><a href="../moduloEmpresa/empresa.html">Empresas</a></li>
+                <li><a href="../moduloHoras/registroHoras.html">Horas</a></li>
+                <li><a href="../moduloValidacionesReportes/validaciones.html">Validaciones</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+<div class="contenedor">
+
+    <!-- TITULO Y CONTADOR -->
+    <div>
+
+        <h1>Registro de Empresas</h1>
+
+        <h3>Empresas: 2</h3>
+
+    </div>
+
+    <!-- FORMULARIO -->
+    <form id="formEmpresas">
+
+        <!-- NOMBRE EMPRESA -->
+        <div>
+
+            <label>Nombre Empresa</label>
+            <input type="text" id="empresa" placeholder="Ingrese la empresa">
+
+        </div>
+
+        <!-- TELEFONO -->
+        <div>
+
+            <label>Teléfono</label>
+            <input type="text" id="telefono" placeholder="Ingrese el teléfono">
+
+        </div>
+
+        <!-- DIRECCION -->
+        <div>
+
+            <label>Dirección</label>
+            <input type="text" id="direccion" placeholder="Ingrese la dirección">
+
+        </div>
+
+        <!-- CORREO -->
+        <div>
+
+            <label>Correo</label>
+            <input type="email" id="correo" placeholder="Ingrese el correo">
+
+        </div>
+
+        <!-- BOTONES -->
+        <div class="botones">
+
+    <button type="button" id="btnRegistrar">
+        Registrar Empresa
+    </button>
+
+    <button type="button" id="btnActualizar">
+        Actualizar
+    </button>
+
+    <button type="button" id="btnLimpiar" disabled>
+        Limpiar
+    </button>
+
+</div>
+
+    </form>
+
+    <!-- TABLA -->
+    <div>
+
+        <h2>Empresas Registradas</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>#</th>
+                    <th>Empresa</th>
+                    <th>Dirección</th>
+                    <th>Teléfono</th>
+                    <th>Correo</th>
+                    <th>Acciones</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>1</td>
+                    <td>Claro</td>
+                    <td>Guayaquil</td>
+                    <td>0985940358</td>
+                    <td>claro@gmail.com</td>
+
+                    <td>
+
+                        <button class="boton-editar">Editar</button>
+
+                        <button class="boton-eliminar">Eliminar</button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>2</td>
+                    <td>CNT</td>
+                    <td>Quito</td>
+                    <td>0995696040</td>
+                    <td>CNT@gmail.com</td>
+
+                    <td>
+                            
+                        <button class="boton-editar">Editar</button>
+
+                        <button class="boton-eliminar">Eliminar</button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>3</td>
+                    <td>Banco Pichincha</td>
+                    <td>Cuenca</td>
+                    <td>0988459605</td>
+                    <td>bcoPichincha@gmail.com</td>
+
+                    <td>
+                            
+                        <button class="boton-editar">Editar</button>
+
+                        <button class="boton-eliminar">Eliminar</button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+</body>
+</html>

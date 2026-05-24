@@ -1,0 +1,338 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+header{
+    background: linear-gradient(135deg, #1f4fd6, #4a78ff);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.28);
+}
+
+/* LOGO + SSP */
+.logo-SSP{
+    display: flex;
+    align-items: center;
+    gap: 05px;
+}
+
+/* IMAGEN PEQUEÑA Y LIMPIA */
+.logo-SSP img{
+    height: 80px;   /* 👈 tamaño pequeño como quieres */
+    width: auto;
+    object-fit: contain;
+}
+
+/* TEXTO SSP */
+.logo-SSP h1{
+    color: white;
+    font-size: 22px;
+    margin: 0;
+}
+
+/* NAV */
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+/* MENU */
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: #dbeafe;
+}
+
+/* MAIN */
+main{
+    padding: 40px;
+}
+
+/* TITULOS */
+h1, h2{
+    color: #1f4fd6;
+    margin-bottom: 25px;
+}
+
+/* BIENVENIDA */
+.bienvenida{
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.bienvenida p{
+    margin-top: 18px;
+    font-size: 18px;
+}
+
+/* CARDS */
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    justify-items: center;
+    margin-top: 25px;
+}
+
+.card{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 10px 28px rgba(0,0,0,0.18);
+    transition: 0.3s;
+    width: 100%;
+    max-width: 320px;
+}
+
+/* separación interna */
+.card h3{
+    margin-bottom: 12px;
+}
+
+.card p{
+    margin-bottom: 15px;
+}
+
+/* IR A MÓDULO */
+.card a{
+    color: #2f6bff;
+    text-decoration: none;
+    font-weight: 600;
+    opacity: 1;
+}
+
+.card a:hover{
+    color: #1f4fd6;
+}
+
+/* CONTENEDOR */
+.contenedor,
+.Contenedor{
+    background-color: white;
+    width: 90%;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    overflow-x: auto;
+}
+
+/* BOTON */
+.btn-agregar{
+    background-color: #1f4fd6;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    text-decoration: none;
+
+}
+
+/* TABLA */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+thead{
+    background-color: #1f4fd6;
+    color: white;
+}
+
+th{
+    text-align: center;
+    white-space: nowrap;
+}
+
+th, td{
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+td{
+    white-space: nowrap;
+}
+
+/* BOTONES TABLA */
+td button{
+    margin: 0 3px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+td a{
+    text-decoration: none;
+}
+
+.boton-editar{
+    background-color: #facc15;
+    color: black;
+    padding: 8px 12px;
+    display: inline-block;
+    border-radius: 20px;
+
+}
+
+.boton-editar:hover{
+    background-color: #eab308;
+}
+
+.boton-eliminar{
+    background-color: #dc2626;
+    color: white;
+    padding: 8px 12px;
+}
+
+.boton-eliminar:hover{
+    background-color: #b91c1c;
+}
+
+/* FORMULARIOS */
+.formulario,
+#formEmpresas{
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 650px;
+}
+
+/* INPUTS */
+form label{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form select{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* FOCUS */
+form input:focus,
+form select:focus{
+    outline: none;
+    border-color: #1f4fd6;
+    box-shadow: 0px 0px 0px 3px rgba(31, 79, 214, 0.2);
+}
+
+/* BOTONES */
+.botones{
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.botones button,
+#formEmpresas button{
+    background-color: #1f4fd6;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* LIMPIAR */
+#btnLimpiar:disabled{
+    background-color: #9ca3af !important;
+    color: #e5e7eb;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* ESTADOS */
+.estado-activo{
+    background-color: #dcfce7;
+    color: #16a34a;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.estado-pendiente{
+    background-color: #fef9c3;
+    color: #ca8a04;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.estado-inactivo{
+    background-color: #f1f5f9;
+    color: #64748b;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.textarea-observacion{
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    resize: vertical; /* permite agrandar hacia abajo */
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px){
+    .cards{
+        grid-template-columns: 1fr;
+    }
+
+    .formulario,
+    #formEmpresas{
+        width: 95%;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+    }
+}

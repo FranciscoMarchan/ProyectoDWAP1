@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo: Validaciones y Reportes</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+ 
+<body>
+ 
+    <header>
+ 
+ <div class="logo-SSP">
+        <img src="../img/ImagenProyectoDWA.png" alt="Logo">
+        <h1>SSP</h1>
+    </div>
+        <nav>
+            <ul>
+                <li><a href="../inicio/index.html">Inicio</a></li>
+                <li><a href="../moduloEstudiante/estudiante.html">Estudiantes</a></li>
+                <li><a href="../moduloConvenios/convenios.html">Convenios</a></li>
+                <li><a href="../moduloEmpresa/empresa.html">Empresas</a></li>
+                <li><a href="../moduloHoras/registroHoras.html">Horas</a></li>
+                <li><a href="../moduloValidacionesReportes/validaciones.html">Validaciones</a></li>
+            </ul>
+        </nav>
+ 
+    </header>
+ 
+    <main>
+ 
+        <div class="contenedor">
+ 
+            <h1>Validaciones y Reportes</h1>
+ 
+            <div class="cards" style="margin-bottom: 35px;">
+ 
+                <div class="card">
+                    <h3>Total de Prácticas</h3>
+                    <p id="total" style="font-size: 36px; font-weight: 800; color: #1f4fd6; margin-bottom: 4px;">4</p>
+                    <p>Registros en el sistema</p>
+                </div>
+ 
+                <div class="card">
+                    <h3>Aprobadas</h3>
+                    <p id="aprobadas" style="font-size: 36px; font-weight: 800; color: #16a34a; margin-bottom: 4px;">3</p>
+                    <p>Validadas institucionalmente</p>
+                </div>
+ 
+                <div class="card">
+                    <h3>Pendientes</h3>
+                    <p id="pendientes" style="font-size: 36px; font-weight: 800; color: #ca8a04; margin-bottom: 4px;">1</p>
+                    <p>En revisión</p>
+                </div>
+ 
+            </div>
+ 
+            <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 10px;">
+ 
+                <select style="padding: 10px 13px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px;">
+                    <option value="">Todos los estados</option>
+                    <option value="Aprobado">Aprobado</option>
+                    <option value="Pendiente">Pendiente</option>
+                    <option value="Rechazado">Rechazado</option>
+                </select>
+ 
+                <select style="padding: 10px 13px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px;">
+                    <option value="">Todas las carreras</option>
+                    <option value="Sistemas Computacionales">Sistemas Computacionales</option>
+                    <option value="Software">Software</option>
+                    <option value="TIC">TIC</option>
+                </select>
+ 
+                <input
+                    type="text"
+                    placeholder="Buscar estudiante..."
+                    style="padding: 10px 13px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; min-width: 200px;"
+                >
+ 
+            </div>
+ 
+            <table>
+ 
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Estudiante</th>
+                        <th>Carrera</th>
+                        <th>Empresa</th>
+                        <th>Horas Completadas</th>
+                        <th>Horas Requeridas</th>
+                        <th>Estado</th>
+                        <th>Observaciones</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+ 
+                <tbody>
+                      <tr>
+                        <td>1</td>
+                        <td>Ashley Villacis</td>
+                        <td>Sistemas Computacionales</td>
+                        <td>Claro</td>
+                        <td>120 hrs</td>
+                        <td>240 hrs</td>
+                        <td><span class="estado-activo">Aprobado</span></td>
+                        <td>Documentación completa, excelente desempeño.</td>
+                        <td>
+                            <button class="boton-editar">Aprobar</button>
+                            <button class="boton-eliminar">Rechazar</button>
+                        </td>
+                    </tr>
+ 
+                    <tr>
+                        <td>2</td>
+                        <td>Wagner Ronquillo</td>
+                        <td>Software</td>
+                        <td>CNT</td>
+                        <td>80 hrs</td>
+                        <td>240 hrs</td>
+                        <td><span class="estado-pendiente">Pendiente</span></td>
+                        <td>Pendiente de entrega de informes parciales.</td>
+                        <td>
+                            <button class="boton-editar">Aprobar</button>
+                            <button class="boton-eliminar">Rechazar</button>
+                        </td>
+                    </tr>
+ 
+                    <tr>
+                        <td>3</td>
+                        <td>Francisco Marchán</td>
+                        <td>TIC</td>
+                        <td>Banco Pichincha</td>
+                        <td>150 hrs</td>
+                        <td>240 hrs</td>
+                        <td><span class="estado-activo">Aprobado</span></td>
+                        <td>Buen avance. Requiere completar 90 horas restantes.</td>
+                        <td>
+                            <button class="boton-editar">Aprobar</button>
+                            <button class="boton-eliminar">Rechazar</button>
+                        </td>
+                    </tr>
+ 
+                    <tr>
+                        <td>4</td>
+                        <td>Neil Goyes</td>
+                        <td>Sistemas Computacionales</td>
+                        <td>Tuenti</td>
+                        <td>190 hrs</td>
+                        <td>240 hrs</td>
+                        <td><span class="estado-activo">Aprobado</span></td>
+                        <td>Práctica casi finalizada. Convenio vigente hasta 31/12/2026.</td>
+                        <td>
+                            <button class="boton-editar">Aprobar</button>
+                            <button class="boton-eliminar">Rechazar</button>
+                        </td>
+                    </tr>
+                </tbody>
+ 
+            </table>
+ 
+            <hr style="margin: 40px 0; border: none; border-top: 1px solid #ddd;">
+ 
+            <h2>Generación de Reportes</h2>
+ 
+            <div class="cards">
+ 
+                <div class="card">
+                    <h3>Reporte de Estudiantes</h3>
+                    <p>Listado completo de estudiantes con estado de prácticas, carrera y empresa asignada.</p>
+                    <button class="btn-agregar">Generar Reporte</button>
+                </div>
+ 
+                <div class="card">
+                    <h3>Reporte de Horas</h3>
+                    <p>Resumen de horas prácticas registradas por estudiante con porcentaje de avance.</p>
+                    <button class="btn-agregar">Generar Reporte</button>
+                </div>
+ 
+                <div class="card">
+                    <h3>Reporte de Convenios</h3>
+                    <p>Estado actual de todos los convenios: activos, pendientes y vencidos.</p>
+                    <button class="btn-agregar">Generar Reporte</button>
+                </div>
+ 
+                <div class="card">
+                    <h3>Reporte de Empresas</h3>
+                    <p>Empresas asociadas con cantidad de estudiantes asignados por empresa.</p>
+                    <button class="btn-agregar">Generar Reporte</button>
+                </div>
+ 
+                <div class="card">
+                    <h3>Reporte de Validaciones</h3>
+                    <p>Detalle de prácticas aprobadas, rechazadas y pendientes con observaciones.</p>
+                    <button class="btn-agregar">Generar Reporte</button>
+                </div>
+ 
+                <div class="card">
+                    <h3>Reporte General</h3>
+                    <p>Informe consolidado del sistema: estudiantes, horas, convenios, empresas y validaciones.</p>
+                    <button class="btn-agregar">Generar Reporte</button>
+                </div>
+ 
+            </div>
+ 
+        </div>
+ 
+    </main>
+
+</body>
+ 
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Editar Veto</title>
+
+</head>
+
+<body>
+
+    <header>
+
+ <div class="logo-SSP">
+        <img src="../img/ImagenProyectoDWA.png" alt="Logo">
+        <h1>SSP</h1>
+    </div>
+
+        <nav>
+            <ul>
+                <li><a href="../inicio/index.html">Inicio</a></li>
+                <li><a href="../moduloEstudiante/estudiante.html">Estudiantes</a></li>
+                <li><a href="../moduloConvenios/convenios.html">Convenios</a></li>
+                <li><a href="../moduloEmpresa/empresa.html">Empresas</a></li>
+                <li><a href="../moduloHoras/registroHoras.html">Horas</a></li>
+                <li><a href="../moduloValidacionesReportes/validaciones.html">Validaciones</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="formulario">
+
+            <h1>Editar Convenio</h1>
+
+            <form>
+
+                <div>
+                    <label>Empresa</label>
+                    <input type="text" value="Veto">
+                </div>
+
+                <div>
+                    <label>Representante Legal</label>
+                    <input type="text" value="Eco. Franklin Salazar">
+                </div>
+
+                <div>
+                    <label>Estudiante</label>
+                    <input type="text" value="Adriana León">
+                </div>
+
+                <div>
+                    <label>Fecha de Inicio</label>
+                    <input type="date" value="2024-06-01">
+                </div>
+
+                <div>
+                    <label>Fecha de Fin</label>
+                    <input type="date" value="2025-06-01">
+                </div>
+
+                <div>
+                    <label>Estado</label>
+
+                    <select>
+                        <option>Activo</option>
+                        <option selected>Pendiente</option>
+                        <option>Inactivo</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Descripción</label>
+
+                    <input
+                        type="text"
+                        value="Convenio académico para vinculación de estudiante con la empresa Veto."
+                    >
+                </div>
+
+                <div class="botones">
+
+                    <a href="convenios.html">
+                        <button type="button">
+                            Actualizar
+                        </button>
+                    </a>
+
+                    <a href="convenios.html">
+                        <button type="button">
+                            Cancelar
+                        </button>
+                    </a>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
